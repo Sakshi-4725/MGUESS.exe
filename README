@@ -1,0 +1,23 @@
+MGUESS.exe — Pastel Pixel Arcade
+==================================
+
+Requirements:
+    python -m pip install pygame
+
+Run:
+    python main.py
+
+Controls:
+    Mouse: use the on-screen buttons
+    Enter: submit a guess / start from the home screen
+    Backspace: delete the last digit
+    Escape: return from instructions
+
+The game uses a 550x360 internal canvas scaled to 1100x720 with
+nearest-neighbour scaling for a crisp pixel-art look.
+
+Current phase:
+    - Pastel pixel landscape and polished home screen
+    - Instructions screen
+    - Dice roll screen
+    - Existing guessing rules and result screens
