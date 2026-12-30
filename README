@@ -1,23 +1,153 @@
-MGUESS.exe — Pastel Pixel Arcade
-==================================
+# 🎮 MGUESS.exe – The Classic Number Challenge
 
-Requirements:
-    python -m pip install pygame
+A colorful retro-style number guessing game built using **Python and Pygame**. Test your luck, use mathematical clues, and find the secret number before your attempts run out!
 
-Run:
-    python main.py
+## 🌟 About the Project
 
-Controls:
-    Mouse: use the on-screen buttons
-    Enter: submit a guess / start from the home screen
-    Backspace: delete the last digit
-    Escape: return from instructions
+MGUESS.exe is a desktop-based number guessing game where players have to discover a randomly generated secret number between **1 and 100**.
 
-The game uses a 550x360 internal canvas scaled to 1100x720 with
-nearest-neighbour scaling for a crisp pixel-art look.
+At the beginning of every round, a virtual dice roll determines how many attempts the player gets. With every incorrect guess, the game provides directional feedback and a random mathematical clue to help narrow down the possibilities.
 
-Current phase:
-    - Pastel pixel landscape and polished home screen
-    - Instructions screen
-    - Dice roll screen
-    - Existing guessing rules and result screens
+The game combines logical thinking, basic mathematics, and a classic arcade-inspired experience.
+
+## ✨ Features
+
+- 🎲 **Animated Dice Roll:** Get 2–6 attempts through a rolling dice animation.
+- 🔢 **Random Secret Number:** A new secret number is generated between 1 and 100 in every round.
+- 💡 **Mathematical Hints:** Receive random clues based on mathematical properties.
+- ⬆️⬇️ **Directional Feedback:** Know whether the secret number is higher or lower than your guess.
+- 🚫 **Input Validation:** Invalid and repeated guesses do not consume attempts.
+- 🏆 **Victory Screen:** Enjoy a trophy, fireworks, confetti, and applause when you win.
+- 💀 **Game Over Screen:** Discover the secret number if you run out of attempts.
+- 🔄 **Replay Option:** Start a new round whenever you want.
+- 🎨 **Retro Arcade UI:** Enjoy a colorful neon-inspired interface with pixel-style game branding.
+- 🖥️ **Resizable Window:** The game interface adjusts to different window sizes.
+
+## 🧮 Mathematical Logic
+
+The game generates different types of mathematical clues based on the secret number:
+
+| Mathematical Property | Example |
+|---|---|
+| Even / Odd | The number is EVEN. |
+| Divisibility by 3 | The number is divisible by 3. |
+| Divisibility by 4 | The number is not divisible by 4. |
+| Divisibility by 5 | The number is divisible by 5. |
+| Divisibility by 7 | The number is not divisible by 7. |
+| Prime / Composite | The number is PRIME. |
+| Perfect Square | The number is a PERFECT SQUARE. |
+| Sum of Digits | The sum of the digits is 12. |
+
+The clues are shuffled so that players receive them in a random order.
+
+## 🎯 How to Play
+
+1. Launch the game and select **START GAME**.
+2. Watch the dice roll animation.
+3. Receive between 2 and 6 attempts.
+4. Enter a number between 1 and 100.
+5. Press **SUBMIT** or hit Enter.
+6. Follow the HIGHER or LOWER feedback.
+7. Use the mathematical clue to improve your next guess.
+8. Find the secret number before your attempts run out!
+
+**Remember:**
+- Invalid inputs do not consume attempts.
+- Repeated guesses do not consume attempts.
+- No mathematical clue is revealed after the final incorrect guess.
+
+## 🛠️ Technologies Used
+
+- **Python** – Core programming language.
+- **Pygame (pygame-ce)** – Game development and graphical interface.
+- **Random Module** – Secret number generation, dice values, and hint randomization.
+- **Math Module** – Mathematical calculations and visual animations.
+- **Sys and OS Modules** – Application control and file handling.
+
+## 📂 Project Structure
+
+```text
+MGUESS.exe/
+│
+├── main.py              # Main game loop and event handling
+├── game_logic.py        # Number guessing and mathematical logic
+├── screens.py           # Game screens, animations and UI
+├── settings.py          # Game settings, colors and fonts
+├── highscore.txt        # High-score data file
+│
+├── assets/
+│   └── sounds/
+│       └── applause.wav # Victory sound effect (optional)
+│
+├── requirements.txt     # Project dependencies
+└── README.md            # Project documentation
+```
+
+## ⚙️ Installation and Setup
+
+Follow these steps to run MGUESS.exe on your computer.
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/YOUR-USERNAME/MGUESS.exe.git
+```
+
+**2. Navigate to the project folder**
+
+```bash
+cd MGUESS.exe
+```
+
+**3. Install the required dependency**
+
+```bash
+pip install pygame-ce
+```
+
+Alternatively:
+
+```bash
+pip install -r requirements.txt
+```
+
+**4. Run the game**
+
+```bash
+python main.py
+```
+
+## 🎮 Controls
+
+| Key / Action | Function |
+|---|---|
+| Mouse Click | Navigate buttons |
+| Enter | Submit guess / Continue |
+| Backspace | Delete input / Go back |
+| Space | Start or restart from relevant screens |
+
+## 🚀 Future Improvements
+
+Some ideas for future development:
+
+- Difficulty levels (Easy, Medium, Hard).
+- Persistent high-score tracking.
+- Player statistics and game history.
+- Additional game modes.
+- More sound effects and animations.
+
+## 👩‍💻 Author
+
+**Sakshi Mishra**
+
+B.Tech – Computer Science Engineering
+
+## 💜 Acknowledgement
+
+Built as a personal Python game development project to explore programming logic, mathematical concepts, event handling, and graphical interface development using Pygame.
+
+---
+
+⭐ If you enjoy playing MGUESS.exe, consider giving this repository a star!
+
+**Think smart. Guess right. Beat the challenge!**
